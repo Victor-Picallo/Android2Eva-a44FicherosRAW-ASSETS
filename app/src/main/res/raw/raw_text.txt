@@ -1,0 +1,6 @@
+Create the raw resource folder in the res folder. It will
+read as follows: res/raw. You can easily create it manually or
+let Android Studio do it for you by right-clicking on the res
+folder and selecting New | Android Resource Directory. When the
+Select Resource Directory dialog opens, select raw as the
+Resource type, as shown in this screenshot:
